@@ -1,0 +1,22 @@
+[manager]
+host = "127.0.0.1"
+port = 8765
+python_executable = "python3"
+
+retention_minutes = 15
+download_root = "/tmp/musicbot"
+
+[[bots]]
+name = "bot1"
+token_env = "DISCORD_BOT1_TOKEN"
+rpc_host = "127.0.0.1"
+rpc_port = 9001
+command_prefix = "!"
+
+[[bots]]
+name = "bot2"
+token_env = "DISCORD_BOT2_TOKEN"
+rpc_host = "127.0.0.1"
+rpc_port = 9002
+command_prefix = "?"
+

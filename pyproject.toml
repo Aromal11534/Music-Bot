@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "musicbot"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "discord.py>=2.3.2",
+  "yt-dlp>=2025.1.1",
+]
+
+[tool.setuptools]
+py-modules = [
+  "manager",
+  "controller",
+  "bot_process",
+  "player",
+  "rpc",
+  "yt",
+  "config",
+  "logging_setup",
+]
+
+[project.scripts]
+musicbot-manager = "manager:main"
+musicbot-controller = "controller:main"
+

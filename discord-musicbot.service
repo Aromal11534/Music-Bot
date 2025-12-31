@@ -1,0 +1,18 @@
+[Unit]
+Description=Discord MusicBot Manager
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/opt/musicbot
+Environment=MUSICBOT_CONFIG=/opt/musicbot/config.toml
+Environment=LOG_LEVEL=INFO
+ExecStart=/opt/musicbot/.venv/bin/python /opt/musicbot/manager.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+
